@@ -1,0 +1,45 @@
+"""Domain models and immutable server-side security context."""
+
+from sentinelsql.models.domain import (
+    AuditWarning,
+    ColumnMetadata,
+    ExecutionResult,
+    FewShotExample,
+    ForeignKeyRef,
+    GuardedResponse,
+    MetricDefinition,
+    OutputFormat,
+    QueryDraft,
+    QueryRequest,
+    ScalarParam,
+    SchemaCatalogSnapshot,
+    ScreeningResult,
+    TableMetadata,
+    ValidatedPlan,
+    ValidationErrorCategory,
+    ValidationFailure,
+    ValidationResult,
+)
+from sentinelsql.models.security import SecurityContext
+
+__all__ = [
+    "AuditWarning",
+    "ColumnMetadata",
+    "ExecutionResult",
+    "FewShotExample",
+    "ForeignKeyRef",
+    "GuardedResponse",
+    "MetricDefinition",
+    "OutputFormat",
+    "QueryDraft",
+    "QueryRequest",
+    "ScalarParam",
+    "SchemaCatalogSnapshot",
+    "ScreeningResult",
+    "SecurityContext",
+    "TableMetadata",
+    "ValidatedPlan",
+    "ValidationErrorCategory",
+    "ValidationFailure",
+    "ValidationResult",
+]
